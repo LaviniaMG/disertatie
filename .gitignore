@@ -1,0 +1,50 @@
+# Secrets — nu commita niciodată
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+venv/
+.venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Tooling / worktrees
+.claude/
+
+# Lucrare (privat — NU se urcă)
+_Disertatie.docx
+_disertatie_unpacked/
+_disertatie_text.md
+capitole_*.md
+diagrame_*.md
+revizuire_completa.md
+STATUS_DISERTATIE.md
+ROADMAP_MAINE.md
+DEMO_SCRIPT.md
+FISA_TEHNICA_PREZENTARE.md
+
+# Temp / output / scratch
+*_context.txt
+_21_*
+_zones.txt
+_section21_output.txt
+_docx_text.txt
+err_*.txt
+out_*.txt
+placeholder.py

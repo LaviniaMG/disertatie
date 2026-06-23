@@ -1,0 +1,33 @@
+{
+  "timestamp": "2026-06-14T15:57:02.464508",
+  "recommended": "gradient_boosting",
+  "models": {
+    "gradient_boosting": {
+      "WAPE_mean": 2.0486481666345018,
+      "Bias_mean": 0.06567628655069711,
+      "Accuracy": 97.95135183336549,
+      "RMSE_mean": 202388969.8266706,
+      "MAE_mean": 61892591.55944001,
+      "n_folds": 3,
+      "n_predictions": 62454
+    },
+    "linear_regression": {
+      "WAPE_mean": 1.9061454026692448,
+      "Bias_mean": -0.007152787960361191,
+      "Accuracy": 98.09385459733076,
+      "RMSE_mean": 231166326.45916682,
+      "MAE_mean": 57587379.21998685,
+      "n_folds": 3,
+      "n_predictions": 62454
+    },
+    "random_forest": {
+      "WAPE_mean": 1.7161480003108143,
+      "Bias_mean": 0.01625694391912394,
+      "Accuracy": 98.28385199968919,
+      "RMSE_mean": 234327391.54598454,
+      "MAE_mean": 51847285.91697562,
+      "n_folds": 3,
+      "n_predictions": 62454
+    }
+  }
+}

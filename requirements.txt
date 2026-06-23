@@ -1,0 +1,14 @@
+pandas>=2.0
+numpy>=1.24
+scikit-learn>=1.3
+joblib>=1.3
+pyodbc>=4.0
+python-dateutil>=2.8
+anthropic>=0.40          # provider: anthropic
+groq>=0.9                # provider: groq (gratuit)
+# google-genai — nu e necesar, Gemini se apeleaza direct via requests REST API
+requests>=2.31           # provider: ollama (local)
+streamlit>=1.35
+plotly>=5.18
+openpyxl>=3.1
+python-dotenv>=1.0
